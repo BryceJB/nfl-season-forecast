@@ -1,0 +1,161 @@
+{
+  "retrieved_utc_date": "2026-10-07",
+  "files": [
+    {
+      "file": "games.csv",
+      "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
+      "bytes": 2183215,
+      "sha256": "205d0ad8dc31125decd42eb55621a68ce4c70b9f1dd4787089befe05c06cbede"
+    },
+    {
+      "file": "stats_team_week_2002.csv",
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_team/stats_team_week_2002.csv",
+      "bytes": 201723,
+      "sha256": "1317991af8052da612ed97ea76d0fc85a56cda0835cde249b4bb7b89c8e5ecb4"
+    },
+    {
+      "file": "stats_team_week_2003.csv",
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_team/stats_team_week_2003.csv",
+      "bytes": 202528,
+      "sha256": "23de2469d2633422dce585d4f5ceb0e31ce34955df4150e964388db38011da6b"
+    },
+    {
+      "file": "stats_team_week_2004.csv",
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_team/stats_team_week_2004.csv",
+      "bytes": 202286,
+      "sha256": "20e70ee3c69d80875e646ef64a860124aa8c547be3c67d3fe377cb2565dd6185"
+    },
+    {
+      "file": "stats_team_week_2005.csv",
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_team/stats_team_week_2005.csv",
+      "bytes": 202756,
+      "sha256": "5a987ad5416218876c5e6c9711d3931e4ecc7aa3ea96a873385b89a97081c09f"
+    },
+    {
+      "file": "stats_team_week_2006.csv",
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_team/stats_team_week_2006.csv",
+      "bytes": 213975,
+      "sha256": "18596b02bd7f4e1fd1a048a368d69b288b1eba24f71b636bbadfbc046a247ba5"
+    },
+    {
+      "file": "stats_team_week_2007.csv",
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_team/stats_team_week_2007.csv",
+      "bytes": 213699,
+      "sha256": "40a92a8e5d8dc124eaa56ec5e576e639149503ffbf0c058f725b5c5091f92d31"
+    },
+    {
+      "file": "stats_team_week_2008.csv",
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_team/stats_team_week_2008.csv",
+      "bytes": 213940,
+      "sha256": "a8fe4d1753be4575443bdad43a8c37620e248882cc77489ccfbb6c18eb6a8eec"
+    },
+    {
+      "file": "stats_team_week_2009.csv",
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_team/stats_team_week_2009.csv",
+      "bytes": 214917,
+      "sha256": "a3171705a58d76db25e0f96fabae52bd1cf47cc44f26052eb1465d512ccda43e"
+    },
+    {
+      "file": "stats_team_week_2010.csv",
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_team/stats_team_week_2010.csv",
+      "bytes": 215059,
+      "sha256": "aebfca58157e4ba6190914591d6cb9392578f1d50e79c672ca9a3b44e496ead0"
+    },
+    {
+      "file": "stats_team_week_2011.csv",
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_team/stats_team_week_2011.csv",
+      "bytes": 215055,
+      "sha256": "731f66ca962f8d7012548a400508bd6ea1fba373229bb8ee388584e5371efa7d"
+    },
+    {
+      "file": "stats_team_week_2012.csv",
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_team/stats_team_week_2012.csv",
+      "bytes": 215528,
+      "sha256": "f12953415da4c78cb947007fba8b6ef8a4c8e9666bd4329dd8e408979b03cfde"
+    },
+    {
+      "file": "stats_team_week_2013.csv",
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_team/stats_team_week_2013.csv",
+      "bytes": 215374,
+      "sha256": "423ddacd4b04c5d873c53aa64ee2ed7710c92ea37f350c8a8e884b395f7a51ac"
+    },
+    {
+      "file": "stats_team_week_2014.csv",
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_team/stats_team_week_2014.csv",
+      "bytes": 215324,
+      "sha256": "c3e0dabe2e5e09594d01e481c94ee1f92527f94b441e480f82c1d06b6299bb77"
+    },
+    {
+      "file": "stats_team_week_2015.csv",
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_team/stats_team_week_2015.csv",
+      "bytes": 215934,
+      "sha256": "d490bbf8817651f083d28b008b75e49714bc6998b0f2495d0df5bca75fc97fb8"
+    },
+    {
+      "file": "stats_team_week_2016.csv",
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_team/stats_team_week_2016.csv",
+      "bytes": 215795,
+      "sha256": "1a6f704d6eda8d26820ffadba05fbb42e6e60d1dc33dc93bc365c244d25349db"
+    },
+    {
+      "file": "stats_team_week_2017.csv",
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_team/stats_team_week_2017.csv",
+      "bytes": 215661,
+      "sha256": "c09fa261c37069b1ffc4ee340b8c90458d7453333321e97d13d6fb8a0aab51f4"
+    },
+    {
+      "file": "stats_team_week_2018.csv",
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_team/stats_team_week_2018.csv",
+      "bytes": 215509,
+      "sha256": "d2df3adf2fbadfb597bc334807f5020aefe2b2ae13d28155f7f01cb981f00555"
+    },
+    {
+      "file": "stats_team_week_2019.csv",
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_team/stats_team_week_2019.csv",
+      "bytes": 215441,
+      "sha256": "d3311b008de52dd95729d76d225b45f51eb91932e8fa3c38c18548397aa00a06"
+    },
+    {
+      "file": "stats_team_week_2020.csv",
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_team/stats_team_week_2020.csv",
+      "bytes": 216943,
+      "sha256": "a8f2cc2055404fc293105af25f14ff28593c32961912e752e2e50f4a6ba461ad"
+    },
+    {
+      "file": "stats_team_week_2021.csv",
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_team/stats_team_week_2021.csv",
+      "bytes": 229707,
+      "sha256": "a094523217f7f351a79f5e667dbe67267e0861a3b76a7a3b62a1cfe49f289673"
+    },
+    {
+      "file": "stats_team_week_2022.csv",
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_team/stats_team_week_2022.csv",
+      "bytes": 228947,
+      "sha256": "9803875bd0b74aa49230288d45359c75e45910f1cf1953ea0f07b9d3db35e4d1"
+    },
+    {
+      "file": "stats_team_week_2023.csv",
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_team/stats_team_week_2023.csv",
+      "bytes": 229582,
+      "sha256": "dc5a387daabe8663deaddac492ad7020d47fb1a66048690b355b406cd8e4c454"
+    },
+    {
+      "file": "stats_team_week_2024.csv",
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_team/stats_team_week_2024.csv",
+      "bytes": 229712,
+      "sha256": "b207a1430c2715d03bbf1844c4eae98695f364851ff6025f422febc2c13f5255"
+    },
+    {
+      "file": "stats_team_week_2025.csv",
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_team/stats_team_week_2025.csv",
+      "bytes": 229660,
+      "sha256": "91058a59d894855377b2f39f40c4e7bdbeef96d12144289dc68215209a1c93cb"
+    },
+    {
+      "file": "stats_team_week_2026.csv",
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_team/stats_team_week_2026.csv",
+      "bytes": 53166,
+      "sha256": "a14523d0324905f6df07d956c4ffdf95b2c9f693af991744ad013bc2624cad8e"
+    }
+  ]
+}

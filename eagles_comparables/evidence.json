@@ -1,0 +1,48 @@
+{
+  "cutoff": "2026 Week 4",
+  "source_snapshot": "Version 5 as of 2026-10-07",
+  "historical_seasons": [
+    2003,
+    2025
+  ],
+  "eligible_team_seasons": 222,
+  "weights": {
+    "point_margin": 0.1,
+    "adj_strength": 0.1,
+    "off_yards_per_play": 0.1,
+    "def_yards_per_play": 0.1,
+    "off_pass_epa": 0.1,
+    "def_pass_epa": 0.1,
+    "net_rush_epa": 0.1,
+    "turnover_margin": 0.05,
+    "net_sack_rate": 0.05,
+    "drive_margin": 0.1,
+    "st_net_epa_per_game": 0.05,
+    "prior_margin": 0.05
+  },
+  "primary_k": 20,
+  "closest20_season_cluster_mean_CI95": [
+    6.595238095238097,
+    9.13888888888889
+  ],
+  "forecast": {
+    "team": "PHI",
+    "team_name": "Eagles",
+    "current_record": "2\u20132",
+    "most_likely_record": "8\u20139",
+    "most_likely_record_probability": 0.215421875,
+    "most_likely_record_probability_pct": 21.5421875,
+    "point_model_expected_wins": 8.316636905232075,
+    "simulation_mean_wins": 8.3447734375,
+    "wins_p10": 6,
+    "wins_p90": 11,
+    "probability_10_plus_wins": 0.2593632812499999,
+    "probability_10_plus_wins_pct": 25.936328125,
+    "under_7": 0.150203125,
+    "seven_to_under_10": 0.59043359375,
+    "ten_plus": 0.25936328124999997
+  },
+  "rank_selection_outcome_perturbation": "passed",
+  "eagles_2024_similarity_rank": 87,
+  "source_sha256": "fec3125afc9e7d818572934d65e8229a63cbcf219ddbeb2e135eb8d95dffd1fd"
+}

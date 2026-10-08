@@ -1,0 +1,197 @@
+{
+  "extracted_as_of": "2026-10-07",
+  "files": [
+    {
+      "season": 2003,
+      "source_url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2003.csv.gz",
+      "definition": "REG week <= 4; offensive rush/dropback excluding kneels, spikes and no-plays; neutral pre-play WP 0.05\u20130.95",
+      "aggregate_sha256": "a3e508c8d057947e0e1c2afd275141f2ddad8d4b0f86463d76b43170c89bf9e7",
+      "team_games": 120,
+      "neutral_plays": 5892
+    },
+    {
+      "season": 2004,
+      "source_url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2004.csv.gz",
+      "definition": "REG week <= 4; offensive rush/dropback excluding kneels, spikes and no-plays; neutral pre-play WP 0.05\u20130.95",
+      "aggregate_sha256": "8576f5028dc989e459f1987e64f6afbe29b6db71d2531f37805cf1befaf6d4b2",
+      "team_games": 120,
+      "neutral_plays": 6365
+    },
+    {
+      "season": 2005,
+      "source_url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2005.csv.gz",
+      "definition": "REG week <= 4; offensive rush/dropback excluding kneels, spikes and no-plays; neutral pre-play WP 0.05\u20130.95",
+      "aggregate_sha256": "59e665532a359c137f5ac8ae15491923f781f532df09a2f0a1deeec138803953",
+      "team_games": 120,
+      "neutral_plays": 6091
+    },
+    {
+      "season": 2006,
+      "source_url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2006.csv.gz",
+      "definition": "REG week <= 4; offensive rush/dropback excluding kneels, spikes and no-plays; neutral pre-play WP 0.05\u20130.95",
+      "aggregate_sha256": "0e54c428a408a7911d45df4e744724bdd5f72c2a9f6d13ddd0c13fd1b99c8911",
+      "team_games": 120,
+      "neutral_plays": 6180
+    },
+    {
+      "season": 2007,
+      "source_url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2007.csv.gz",
+      "definition": "REG week <= 4; offensive rush/dropback excluding kneels, spikes and no-plays; neutral pre-play WP 0.05\u20130.95",
+      "aggregate_sha256": "f36874b25b1bd07f96d72c27f80440abcb1f5677f5c7de8262a17fdb0f431bc7",
+      "team_games": 124,
+      "neutral_plays": 6405
+    },
+    {
+      "season": 2008,
+      "source_url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2008.csv.gz",
+      "definition": "REG week <= 4; offensive rush/dropback excluding kneels, spikes and no-plays; neutral pre-play WP 0.05\u20130.95",
+      "aggregate_sha256": "3b7566c0a8ac1506d4831fa23db06cdff4a617288c77742455b0cfff1e2715fb",
+      "team_games": 120,
+      "neutral_plays": 6227
+    },
+    {
+      "season": 2009,
+      "source_url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2009.csv.gz",
+      "definition": "REG week <= 4; offensive rush/dropback excluding kneels, spikes and no-plays; neutral pre-play WP 0.05\u20130.95",
+      "aggregate_sha256": "4d0eb3c9420e5740bce244b30508e799f25f87214eabec1a60c301c99e3839d2",
+      "team_games": 124,
+      "neutral_plays": 6381
+    },
+    {
+      "season": 2010,
+      "source_url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2010.csv.gz",
+      "definition": "REG week <= 4; offensive rush/dropback excluding kneels, spikes and no-plays; neutral pre-play WP 0.05\u20130.95",
+      "aggregate_sha256": "c5df71149b0c5af18b613823b73075df01ccbaede2353c294bdc0486c6877ba9",
+      "team_games": 124,
+      "neutral_plays": 6539
+    },
+    {
+      "season": 2011,
+      "source_url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2011.csv.gz",
+      "definition": "REG week <= 4; offensive rush/dropback excluding kneels, spikes and no-plays; neutral pre-play WP 0.05\u20130.95",
+      "aggregate_sha256": "2b96fd4220ef5e34659c131650126429485907b256f7f8a5f0caaa807d59d386",
+      "team_games": 128,
+      "neutral_plays": 6990
+    },
+    {
+      "season": 2012,
+      "source_url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2012.csv.gz",
+      "definition": "REG week <= 4; offensive rush/dropback excluding kneels, spikes and no-plays; neutral pre-play WP 0.05\u20130.95",
+      "aggregate_sha256": "dbce1e4a67e7ebae543b33f45775c0640753e8fe8001a21174d0908487c16e60",
+      "team_games": 126,
+      "neutral_plays": 6766
+    },
+    {
+      "season": 2013,
+      "source_url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2013.csv.gz",
+      "definition": "REG week <= 4; offensive rush/dropback excluding kneels, spikes and no-plays; neutral pre-play WP 0.05\u20130.95",
+      "aggregate_sha256": "c5ab83bbf8998829ab48ac992d0a67f3e77565eb85b5c31523332832e7485a3b",
+      "team_games": 126,
+      "neutral_plays": 6851
+    },
+    {
+      "season": 2014,
+      "source_url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2014.csv.gz",
+      "definition": "REG week <= 4; offensive rush/dropback excluding kneels, spikes and no-plays; neutral pre-play WP 0.05\u20130.95",
+      "aggregate_sha256": "7ede280f18b419f45aa2ba6a985c0c713b913905d9ac64588cc85a5e572301b4",
+      "team_games": 122,
+      "neutral_plays": 6277
+    },
+    {
+      "season": 2015,
+      "source_url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2015.csv.gz",
+      "definition": "REG week <= 4; offensive rush/dropback excluding kneels, spikes and no-plays; neutral pre-play WP 0.05\u20130.95",
+      "aggregate_sha256": "b42c5eaaa1c93f4596db251516267087162c89fb3465416aa30b2268250a6045",
+      "team_games": 126,
+      "neutral_plays": 6587
+    },
+    {
+      "season": 2016,
+      "source_url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2016.csv.gz",
+      "definition": "REG week <= 4; offensive rush/dropback excluding kneels, spikes and no-plays; neutral pre-play WP 0.05\u20130.95",
+      "aggregate_sha256": "594244803cd5844b6b7ca08ba27102c56840e9d46a7155868992d427678e9d43",
+      "team_games": 126,
+      "neutral_plays": 6749
+    },
+    {
+      "season": 2017,
+      "source_url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2017.csv.gz",
+      "definition": "REG week <= 4; offensive rush/dropback excluding kneels, spikes and no-plays; neutral pre-play WP 0.05\u20130.95",
+      "aggregate_sha256": "dcf83b58ce442aa1ec084780d96db65487c576ae0286b680fe20f2ac5af067f0",
+      "team_games": 126,
+      "neutral_plays": 6513
+    },
+    {
+      "season": 2018,
+      "source_url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2018.csv.gz",
+      "definition": "REG week <= 4; offensive rush/dropback excluding kneels, spikes and no-plays; neutral pre-play WP 0.05\u20130.95",
+      "aggregate_sha256": "ff19f7acae4061117200c27e37cce27b35970d40271686f7e7efddf5e2c8604a",
+      "team_games": 126,
+      "neutral_plays": 6752
+    },
+    {
+      "season": 2019,
+      "source_url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2019.csv.gz",
+      "definition": "REG week <= 4; offensive rush/dropback excluding kneels, spikes and no-plays; neutral pre-play WP 0.05\u20130.95",
+      "aggregate_sha256": "97c59a2a90ae4c803369478fbd5c81e93656192bab8c7f10f88c5e87eeab77ca",
+      "team_games": 126,
+      "neutral_plays": 6585
+    },
+    {
+      "season": 2020,
+      "source_url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2020.csv.gz",
+      "definition": "REG week <= 4; offensive rush/dropback excluding kneels, spikes and no-plays; neutral pre-play WP 0.05\u20130.95",
+      "aggregate_sha256": "e944e8748ecf31e9e98fe66917ac2b2eebc4d4042881d324f00488d75711f2ae",
+      "team_games": 126,
+      "neutral_plays": 6905
+    },
+    {
+      "season": 2021,
+      "source_url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2021.csv.gz",
+      "definition": "REG week <= 4; offensive rush/dropback excluding kneels, spikes and no-plays; neutral pre-play WP 0.05\u20130.95",
+      "aggregate_sha256": "be11a2dd0f31d33c14938690eaaf5d1d5f1f64eea6c5144a3524064f2cb6d2a1",
+      "team_games": 128,
+      "neutral_plays": 6785
+    },
+    {
+      "season": 2022,
+      "source_url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2022.csv.gz",
+      "definition": "REG week <= 4; offensive rush/dropback excluding kneels, spikes and no-plays; neutral pre-play WP 0.05\u20130.95",
+      "aggregate_sha256": "220aa26c9220dfc5d872f0ff09635c4defa3cd0d3981ec84aaaaeac4a058201b",
+      "team_games": 128,
+      "neutral_plays": 6862
+    },
+    {
+      "season": 2023,
+      "source_url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2023.csv.gz",
+      "definition": "REG week <= 4; offensive rush/dropback excluding kneels, spikes and no-plays; neutral pre-play WP 0.05\u20130.95",
+      "aggregate_sha256": "cfd03e8860544c80a9da765cad0c41ce2033737f0bf6a048ae24388525a85db2",
+      "team_games": 128,
+      "neutral_plays": 6719
+    },
+    {
+      "season": 2024,
+      "source_url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2024.csv.gz",
+      "definition": "REG week <= 4; offensive rush/dropback excluding kneels, spikes and no-plays; neutral pre-play WP 0.05\u20130.95",
+      "aggregate_sha256": "79bbc0df54ee16ff35b5c538bf4f0131f01bc88ba6bcacc2d570618a8cd079c0",
+      "team_games": 128,
+      "neutral_plays": 6462
+    },
+    {
+      "season": 2025,
+      "source_url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2025.csv.gz",
+      "definition": "REG week <= 4; offensive rush/dropback excluding kneels, spikes and no-plays; neutral pre-play WP 0.05\u20130.95",
+      "aggregate_sha256": "aa309eb2a2e9dc0c28e8f4c83c6999092d9ea94f27da803c2e5a6d4abf6e081d",
+      "team_games": 128,
+      "neutral_plays": 6581
+    },
+    {
+      "season": 2026,
+      "source_url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2026.csv.gz",
+      "definition": "REG week <= 4; offensive rush/dropback excluding kneels, spikes and no-plays; neutral pre-play WP 0.05\u20130.95",
+      "aggregate_sha256": "faeb3a43716bde6a2a02b8d8b6b9a3626d30b026f5c11fc85a02f74e84d0ce5f",
+      "team_games": 128,
+      "neutral_plays": 6902
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "remaining_game_probability_reconciliation": "passed",
+  "record_probability_reconciliation": "passed",
+  "point_forecast_reproduction": "passed",
+  "league_win_total_reconciliation": "passed",
+  "record_mode_reconciliation": "passed",
+  "report_structure": "passed",
+  "season_simulations": 256000,
+  "remaining_games": 208,
+  "record_probability_rows": 448,
+  "ranked_teams": 32
+}

@@ -1,0 +1,11 @@
+feature,standardized_log_odds_coefficient
+win_rate,0.0631096596405998
+point_margin,0.5615069185644589
+prior_margin,0.2584119476431162
+opponent_margin,0.12675767420703496
+net_yards_per_play,0.016182211405447906
+net_pass_epa,-0.08321432031460595
+net_rush_epa,-0.04788335240865567
+turnover_margin,-0.0272859316238513
+net_sack_rate,0.05796725277810646
+home_venue,0.26959701868196534

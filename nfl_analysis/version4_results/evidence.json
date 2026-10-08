@@ -1,0 +1,28 @@
+{
+  "version": 4,
+  "selected_by_checkpoint": {
+    "4": "Core logistic",
+    "6": "Core logistic",
+    "8": "Core logistic",
+    "10": "Core logistic"
+  },
+  "current_model": "Core logistic",
+  "development_years": [
+    2012,
+    2016
+  ],
+  "calibration_years": [
+    2017,
+    2019
+  ],
+  "evaluation_years": [
+    2020,
+    2025
+  ],
+  "model_families": 7,
+  "unique_evaluation_team_seasons": 192,
+  "current_interval_multiplier": 1.786788635870628,
+  "joint_simulations": 12800,
+  "deep_tiebreak_fallbacks": 8,
+  "max_current_expected_win_change_vs_v3": 1.7763568394002505e-15
+}

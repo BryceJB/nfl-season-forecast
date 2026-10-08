@@ -1,0 +1,11 @@
+{
+  "special_teams_rank_reconciliation": "passed",
+  "model_family_row_reconciliation": "passed",
+  "phase3_core_baseline_reproduction": "passed",
+  "fixture_swap_feature_symmetry": "passed",
+  "league_and_interval_reconciliation": "passed",
+  "report_structure": "passed",
+  "ranked_teams": 32,
+  "model_families": 7,
+  "historical_forecasts": 12544
+}

@@ -1,0 +1,40 @@
+{
+  "full_vs_record_MAE_improvement": 0.03675915626089766,
+  "season_bootstrap_95_CI": [
+    -0.03794614174746571,
+    0.11790435161528764
+  ],
+  "held_out_seasons": [
+    2015,
+    2025
+  ],
+  "team_seasons": 352,
+  "as_of": "2026-10-07",
+  "cutoff_week": 4,
+  "completed_current_games": 64,
+  "current_teams": 32,
+  "simulation_runs": 30000,
+  "features": {
+    "Record only": [
+      "win_rate"
+    ],
+    "Scoring + history": [
+      "win_rate",
+      "point_margin",
+      "prior_margin",
+      "opponent_margin"
+    ],
+    "Full efficiency": [
+      "win_rate",
+      "point_margin",
+      "prior_margin",
+      "opponent_margin",
+      "net_yards_per_play",
+      "net_pass_epa",
+      "net_rush_epa",
+      "turnover_margin",
+      "net_sack_rate"
+    ]
+  },
+  "seed": 42
+}

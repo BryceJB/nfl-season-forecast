@@ -1,0 +1,289 @@
+team,model,expected_wins
+ARI,Baseline,6.062123732449508
+ATL,Baseline,8.331175399402385
+BAL,Baseline,10.252672827844767
+BUF,Baseline,10.642089830937438
+CAR,Baseline,8.531208496301325
+CHI,Baseline,10.460639370521466
+CIN,Baseline,8.74005131123467
+CLE,Baseline,9.057538312484215
+DAL,Baseline,8.274100031044052
+DEN,Baseline,8.980669413649597
+DET,Baseline,8.922851748511391
+GB,Baseline,7.879525391125766
+HOU,Baseline,6.4051752069457075
+IND,Baseline,9.045783000560158
+JAX,Baseline,11.94115859892856
+KC,Baseline,11.753801571983239
+LA,Baseline,9.923934318172211
+LAC,Baseline,5.0443204316359305
+LV,Baseline,8.745893944707738
+MIA,Baseline,4.426772624093687
+MIN,Baseline,11.818813243562833
+NE,Baseline,9.862444096675244
+NO,Baseline,6.458522932658091
+NYG,Baseline,9.029066660080241
+NYJ,Baseline,5.846969969003616
+PHI,Baseline,8.316636905232075
+PIT,Baseline,8.492809180137028
+SEA,Baseline,11.200743512067197
+SF,Baseline,12.21855504797326
+TB,Baseline,5.289640451980611
+TEN,Baseline,4.074552117312098
+WAS,Baseline,5.969760320783898
+ARI,Pass/rush matchups,5.827410021674403
+ATL,Pass/rush matchups,8.644279347945059
+BAL,Pass/rush matchups,10.559013251017305
+BUF,Pass/rush matchups,10.55154564373861
+CAR,Pass/rush matchups,8.425755538322086
+CHI,Pass/rush matchups,10.741034209982429
+CIN,Pass/rush matchups,8.400055756170161
+CLE,Pass/rush matchups,8.97929023688451
+DAL,Pass/rush matchups,7.992753813949113
+DEN,Pass/rush matchups,9.015397117635343
+DET,Pass/rush matchups,8.743232830775627
+GB,Pass/rush matchups,7.8711031394804
+HOU,Pass/rush matchups,6.424239500771575
+IND,Pass/rush matchups,8.981511413820884
+JAX,Pass/rush matchups,11.99830125383636
+KC,Pass/rush matchups,11.582254194830742
+LA,Pass/rush matchups,9.831123386198653
+LAC,Pass/rush matchups,5.223690216961889
+LV,Pass/rush matchups,8.779508236953792
+MIA,Pass/rush matchups,4.52163661874598
+MIN,Pass/rush matchups,11.729454039030403
+NE,Pass/rush matchups,9.951703582241572
+NO,Pass/rush matchups,6.458548213101258
+NYG,Pass/rush matchups,9.2926302462566
+NYJ,Pass/rush matchups,5.872690276205602
+PHI,Pass/rush matchups,8.337166157256119
+PIT,Pass/rush matchups,8.161153271694024
+SEA,Pass/rush matchups,11.332763257254769
+SF,Pass/rush matchups,12.351062583639282
+TB,Pass/rush matchups,5.084360389418428
+TEN,Pass/rush matchups,4.225177723542867
+WAS,Pass/rush matchups,6.110154530664158
+ARI,Drive efficiency,6.163928443848933
+ATL,Drive efficiency,8.380265095661281
+BAL,Drive efficiency,10.301423618714157
+BUF,Drive efficiency,10.675508048094686
+CAR,Drive efficiency,8.69744847490748
+CHI,Drive efficiency,10.653004451700435
+CIN,Drive efficiency,8.84798522823389
+CLE,Drive efficiency,8.889148136630363
+DAL,Drive efficiency,8.458146522593262
+DEN,Drive efficiency,8.868765292282275
+DET,Drive efficiency,8.758764772649887
+GB,Drive efficiency,7.732131916351185
+HOU,Drive efficiency,6.423603939697375
+IND,Drive efficiency,9.000697058148923
+JAX,Drive efficiency,11.93588899149945
+KC,Drive efficiency,11.641669383472776
+LA,Drive efficiency,9.831552925236046
+LAC,Drive efficiency,5.0139029147893845
+LV,Drive efficiency,8.94487396699201
+MIA,Drive efficiency,4.390318616165331
+MIN,Drive efficiency,11.71328740235263
+NE,Drive efficiency,9.841684642651764
+NO,Drive efficiency,6.4415649378912265
+NYG,Drive efficiency,9.096945082988773
+NYJ,Drive efficiency,5.959386907692963
+PHI,Drive efficiency,8.18372491854138
+PIT,Drive efficiency,8.357593789625318
+SEA,Drive efficiency,11.18655612443186
+SF,Drive efficiency,12.158099730309866
+TB,Drive efficiency,5.415720277828608
+TEN,Drive efficiency,4.091518731692635
+WAS,Drive efficiency,5.94488965632385
+ARI,Matchups + drives,5.903941984946351
+ATL,Matchups + drives,8.63927381369592
+BAL,Matchups + drives,10.52863073140423
+BUF,Matchups + drives,10.64807161594956
+CAR,Matchups + drives,8.536488319064608
+CHI,Matchups + drives,10.917022153410468
+CIN,Matchups + drives,8.429472792557366
+CLE,Matchups + drives,8.862981815664156
+DAL,Matchups + drives,8.204460676824052
+DEN,Matchups + drives,8.91510621045893
+DET,Matchups + drives,8.602442089671245
+GB,Matchups + drives,7.746833603802877
+HOU,Matchups + drives,6.3375304556084835
+IND,Matchups + drives,9.060172994861077
+JAX,Matchups + drives,11.960346897169455
+KC,Matchups + drives,11.492252027771986
+LA,Matchups + drives,9.71004738652844
+LAC,Matchups + drives,5.264640086252141
+LV,Matchups + drives,8.956688551123701
+MIA,Matchups + drives,4.446962211011123
+MIN,Matchups + drives,11.727734758011508
+NE,Matchups + drives,9.969232365378401
+NO,Matchups + drives,6.459901793084606
+NYG,Matchups + drives,9.416649202228312
+NYJ,Matchups + drives,5.85401880413679
+PHI,Matchups + drives,8.27179088525022
+PIT,Matchups + drives,8.131919002856668
+SEA,Matchups + drives,11.270198703615126
+SF,Matchups + drives,12.34896598370926
+TB,Matchups + drives,5.161841131112771
+TEN,Matchups + drives,4.20582363249947
+WAS,Matchups + drives,6.018557320340693
+ARI,Recent matchups + drives,5.842153497967807
+ATL,Recent matchups + drives,8.877723932324255
+BAL,Recent matchups + drives,10.498847005271616
+BUF,Recent matchups + drives,10.61889530751204
+CAR,Recent matchups + drives,8.588286921399593
+CHI,Recent matchups + drives,10.871056443157814
+CIN,Recent matchups + drives,8.236413415354042
+CLE,Recent matchups + drives,9.102658475246447
+DAL,Recent matchups + drives,8.218159443171004
+DEN,Recent matchups + drives,8.994273759483885
+DET,Recent matchups + drives,8.539490592549186
+GB,Recent matchups + drives,7.908107576944874
+HOU,Recent matchups + drives,6.30965698693686
+IND,Recent matchups + drives,9.22998985113026
+JAX,Recent matchups + drives,11.815482797698662
+KC,Recent matchups + drives,11.468056435155736
+LA,Recent matchups + drives,9.831596167947437
+LAC,Recent matchups + drives,5.299342383205464
+LV,Recent matchups + drives,8.800777968276543
+MIA,Recent matchups + drives,4.518150641262579
+MIN,Recent matchups + drives,11.684096304142045
+NE,Recent matchups + drives,9.993224897532325
+NO,Recent matchups + drives,6.272395847743296
+NYG,Recent matchups + drives,9.53453212385185
+NYJ,Recent matchups + drives,5.660445687086948
+PHI,Recent matchups + drives,8.252898337512072
+PIT,Recent matchups + drives,8.12303984652602
+SEA,Recent matchups + drives,11.307440934681063
+SF,Recent matchups + drives,12.236122776781793
+TB,Recent matchups + drives,5.151132581859554
+TEN,Recent matchups + drives,4.2209668243615495
+WAS,Recent matchups + drives,5.994584235925389
+ARI,Plus special teams,5.910551257539442
+ATL,Plus special teams,8.614068392527482
+BAL,Plus special teams,10.528765050319862
+BUF,Plus special teams,10.67928387499064
+CAR,Plus special teams,8.51365936058141
+CHI,Plus special teams,10.928094611008657
+CIN,Plus special teams,8.52483014438271
+CLE,Plus special teams,8.813284557723797
+DAL,Plus special teams,8.160841786985833
+DEN,Plus special teams,8.898047008616482
+DET,Plus special teams,8.700044562510744
+GB,Plus special teams,7.788562007415481
+HOU,Plus special teams,6.312305434398097
+IND,Plus special teams,9.168156582222045
+JAX,Plus special teams,12.002151919964945
+KC,Plus special teams,11.44763650367601
+LA,Plus special teams,9.618495011068084
+LAC,Plus special teams,5.071441542310619
+LV,Plus special teams,9.018487848775518
+MIA,Plus special teams,4.277331431382905
+MIN,Plus special teams,11.806106161752764
+NE,Plus special teams,9.96845426083618
+NO,Plus special teams,6.521201971837866
+NYG,Plus special teams,9.587580864711638
+NYJ,Plus special teams,6.039942088394857
+PHI,Plus special teams,8.329680701127616
+PIT,Plus special teams,8.042263672943418
+SEA,Plus special teams,11.42622888472023
+SF,Plus special teams,12.233224548554668
+TB,Plus special teams,5.143163407801457
+TEN,Plus special teams,3.9996715355791803
+WAS,Plus special teams,5.926443013339366
+ARI,Past-line benchmark,6.017749696715951
+ATL,Past-line benchmark,8.000217978951607
+BAL,Past-line benchmark,10.847248547472
+BUF,Past-line benchmark,10.857337009746127
+CAR,Past-line benchmark,8.29098209074245
+CHI,Past-line benchmark,10.153966441199247
+CIN,Past-line benchmark,9.117038859543815
+CLE,Past-line benchmark,8.536804357628109
+DAL,Past-line benchmark,8.411481266821045
+DEN,Past-line benchmark,8.94413286931999
+DET,Past-line benchmark,9.330198502245267
+GB,Past-line benchmark,8.511936271399557
+HOU,Past-line benchmark,6.481615487372864
+IND,Past-line benchmark,8.792708731629592
+JAX,Past-line benchmark,11.490907412088427
+KC,Past-line benchmark,12.00599760333037
+LA,Past-line benchmark,9.872978034556217
+LAC,Past-line benchmark,5.357522200301692
+LV,Past-line benchmark,8.509629264403737
+MIA,Past-line benchmark,3.9465866469600734
+MIN,Past-line benchmark,11.757763148722649
+NE,Past-line benchmark,9.48111271385704
+NO,Past-line benchmark,6.520306251677697
+NYG,Past-line benchmark,8.679507941929993
+NYJ,Past-line benchmark,6.126132882694073
+PHI,Past-line benchmark,8.876207400561121
+PIT,Past-line benchmark,8.453962383423706
+SEA,Past-line benchmark,11.236016318758375
+SF,Past-line benchmark,11.983862495892081
+TB,Past-line benchmark,5.394630586947329
+TEN,Past-line benchmark,4.173254503683421
+WAS,Past-line benchmark,5.840204099424377
+ARI,All inputs + past lines,5.788877496266684
+ATL,All inputs + past lines,8.432821394254077
+BAL,All inputs + past lines,11.368419885409901
+BUF,All inputs + past lines,10.926966238832128
+CAR,All inputs + past lines,8.100574780169882
+CHI,All inputs + past lines,10.512652445674041
+CIN,All inputs + past lines,8.873411414046984
+CLE,All inputs + past lines,8.098685586825292
+DAL,All inputs + past lines,8.136593764908394
+DEN,All inputs + past lines,8.86713746694057
+DET,All inputs + past lines,9.246358727009055
+GB,All inputs + past lines,8.631459054689943
+HOU,All inputs + past lines,6.380309884186319
+IND,All inputs + past lines,8.925243901752093
+JAX,All inputs + past lines,11.521003174891272
+KC,All inputs + past lines,11.783999424851219
+LA,All inputs + past lines,9.414605570041566
+LAC,All inputs + past lines,5.453762368329737
+LV,All inputs + past lines,8.753488562759394
+MIA,All inputs + past lines,3.7247638959261193
+MIN,All inputs + past lines,11.744819586353271
+NE,All inputs + past lines,9.414174015113883
+NO,All inputs + past lines,6.553524507089596
+NYG,All inputs + past lines,9.283265910307062
+NYJ,All inputs + past lines,6.4326542699848295
+PHI,All inputs + past lines,9.138088024045576
+PIT,All inputs + past lines,7.8742473709678364
+SEA,All inputs + past lines,11.635774466716155
+SF,All inputs + past lines,11.905093239133654
+TB,All inputs + past lines,5.205179675553913
+TEN,All inputs + past lines,4.121528803785681
+WAS,All inputs + past lines,5.7505150931838775
+ARI,Nonlinear boosting,5.800583825255044
+ATL,Nonlinear boosting,8.391998017590884
+BAL,Nonlinear boosting,11.31268941016813
+BUF,Nonlinear boosting,11.148166844124397
+CAR,Nonlinear boosting,8.246967742786115
+CHI,Nonlinear boosting,10.559996796239409
+CIN,Nonlinear boosting,9.101297569629267
+CLE,Nonlinear boosting,7.88668054832243
+DAL,Nonlinear boosting,8.247790321186486
+DEN,Nonlinear boosting,8.87003067031456
+DET,Nonlinear boosting,9.126191880522358
+GB,Nonlinear boosting,8.39273726893409
+HOU,Nonlinear boosting,6.407883236822775
+IND,Nonlinear boosting,8.985721818552515
+JAX,Nonlinear boosting,11.587255527333854
+KC,Nonlinear boosting,11.871213372909736
+LA,Nonlinear boosting,9.507094019166194
+LAC,Nonlinear boosting,5.196327597997481
+LV,Nonlinear boosting,9.000950909513906
+MIA,Nonlinear boosting,3.551430093638967
+MIN,Nonlinear boosting,11.814072153058737
+NE,Nonlinear boosting,9.774936832376698
+NO,Nonlinear boosting,6.390024633102177
+NYG,Nonlinear boosting,9.107688471718648
+NYJ,Nonlinear boosting,6.1164237539283475
+PHI,Nonlinear boosting,9.101727741218449
+PIT,Nonlinear boosting,7.983430660682983
+SEA,Nonlinear boosting,11.643647104626107
+SF,Nonlinear boosting,11.9226406329168
+TB,Nonlinear boosting,5.191599077617736
+TEN,Nonlinear boosting,4.115462113612624
+WAS,Nonlinear boosting,5.645339354132099

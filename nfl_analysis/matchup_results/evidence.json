@@ -1,0 +1,39 @@
+{
+  "selected_by_checkpoint": {
+    "4": "Baseline",
+    "6": "Baseline",
+    "8": "Baseline",
+    "10": "Baseline"
+  },
+  "development_years": [
+    2012,
+    2016
+  ],
+  "calibration_years": [
+    2017,
+    2019
+  ],
+  "evaluation_years": [
+    2020,
+    2025
+  ],
+  "unique_evaluation_team_seasons": 192,
+  "evaluation_snapshots_per_model": 768,
+  "candidate_models": 9,
+  "selection_tolerance_wins": 0.03,
+  "week4_improvement_vs_baseline": 0.0,
+  "week4_improvement_95_CI": [
+    0.0,
+    0.0
+  ],
+  "current_model": "Baseline",
+  "current_interval_multiplier": 1.786788635870628,
+  "strength_bootstraps": 64,
+  "joint_simulations": 12800,
+  "deep_tiebreak_fallbacks": 3,
+  "current_feature_names": [
+    "win_rate",
+    "strength",
+    "home_venue"
+  ]
+}

@@ -1,0 +1,5 @@
+model,development_MAE,features
+Opponent + shrinkage,1.8523730207149949,2
+Adjusted + play,1.880738797466897,5
+Prior pilot,1.9095587363359687,9
+Record only,1.977346962721338,1

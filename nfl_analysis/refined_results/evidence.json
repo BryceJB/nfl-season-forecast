@@ -1,0 +1,36 @@
+{
+  "selected_model": "Opponent + shrinkage",
+  "prior_games": 16.0,
+  "prior_retention": 0.5,
+  "selection_years": [
+    2012,
+    2016
+  ],
+  "calibration_years": [
+    2017,
+    2019
+  ],
+  "evaluation_years": [
+    2020,
+    2025
+  ],
+  "evaluated_team_seasons": 192,
+  "fixed_interval_coverage": 0.7291666666666666,
+  "calibrated_interval_coverage": 0.8802083333333334,
+  "fixed_interval_mean_width": 4.34375,
+  "calibrated_interval_mean_width": 6.666609232734296,
+  "calibration_multiplier": 1.9543584169132664,
+  "MAE_improvement_vs_pilot": -0.0031399371825909426,
+  "improvement_95_CI": [
+    -0.055035969735514535,
+    0.040369891608410945
+  ],
+  "neutral_plays": 157366,
+  "strength_bootstraps": 96,
+  "joint_simulations": 19200,
+  "tiebreak_fallbacks": 6,
+  "fallbacks_per_simulation": 0.0003125,
+  "current_interval_multiplier": 1.786788635870628,
+  "fixed_strength_playoff_Brier": 0.15996237500000002,
+  "fixed_strength_division_Brier": 0.12909697916666665
+}

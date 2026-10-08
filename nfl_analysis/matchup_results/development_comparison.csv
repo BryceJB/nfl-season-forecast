@@ -1,0 +1,37 @@
+checkpoint,model,MAE
+4,All inputs + past lines,1.8791654082372937
+4,Baseline,1.8523730207149973
+4,Drive efficiency,1.8758201524399112
+4,Matchups + drives,1.8927135800819221
+4,Nonlinear boosting,1.8909371001974278
+4,Pass/rush matchups,1.8954000026631377
+4,Past-line benchmark,1.83988092848005
+4,Plus special teams,1.9008430827295117
+4,Recent matchups + drives,1.8850541974531674
+6,All inputs + past lines,1.594759520633487
+6,Baseline,1.5835125250611672
+6,Drive efficiency,1.5933578174971377
+6,Matchups + drives,1.5984534653641034
+6,Nonlinear boosting,1.6226778820352608
+6,Pass/rush matchups,1.5807822407825687
+6,Past-line benchmark,1.5802777434444495
+6,Plus special teams,1.6000942876761897
+6,Recent matchups + drives,1.5776013733414016
+8,All inputs + past lines,1.444037728440437
+8,Baseline,1.435275191015704
+8,Drive efficiency,1.4522674704053387
+8,Matchups + drives,1.4507333794587367
+8,Nonlinear boosting,1.4728915244325487
+8,Pass/rush matchups,1.4514618660413228
+8,Past-line benchmark,1.4276722920863603
+8,Plus special teams,1.4484015246797877
+8,Recent matchups + drives,1.4187883952004579
+10,All inputs + past lines,1.1870560846539453
+10,Baseline,1.165505189767496
+10,Drive efficiency,1.168403283990075
+10,Matchups + drives,1.1800252675266332
+10,Nonlinear boosting,1.1752396938750294
+10,Pass/rush matchups,1.180177627648377
+10,Past-line benchmark,1.1709231129561664
+10,Plus special teams,1.1817015527473944
+10,Recent matchups + drives,1.1787665179383986

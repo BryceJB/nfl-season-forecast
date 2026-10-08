@@ -1,0 +1,21 @@
+Version / change,Comparison,Final-win MAE effect,Interpretation
+V1: broad efficiency statistics,Full efficiency vs record only,0.03675915626089754,Small improvement; season-bootstrap interval included zero.
+V1: scoring and history,Scoring/history vs full efficiency,0.010535206778400807,Simpler scoring/history model performed slightly better.
+V2: opponent adjustment and shrinkage,Opponent/shrinkage vs prior-pilot features,-0.0031399371825915345,Essentially unchanged; interval included zero.
+V2: adjusted play efficiency,Adjusted play vs opponent/shrinkage,-0.01384960864318674,Worse; feature group was not promoted.
+V2: empirical interval calibration,Calibrated vs fixed-strength 80% ranges,,Coverage increased 72.9% to 88.0%; mean width increased 4.34 to 6.67 wins.
+V3: passing/rushing matchups,Pass/rush matchups vs V3 baseline,-0.02942327782995169,Worsened Week-4 evaluation
+V3: drive efficiency,Drive efficiency vs V3 baseline,-0.0013512701086819678,Worsened Week-4 evaluation
+V3: combined matchups and drives,Matchups + drives vs V3 baseline,-0.03465347585629042,Worsened Week-4 evaluation
+V3: four-week recency weighting,Recent matchups + drives vs V3 baseline,-0.031498399991062076,Worsened Week-4 evaluation
+V3: special teams added,Plus special teams vs V3 baseline,-0.03280594215883559,Worsened Week-4 evaluation
+V3: completed-game market ratings,Past-line benchmark vs V3 baseline,0.0262755375717183,Improved Week-4 evaluation
+V3: all rich inputs and market,All inputs + past lines vs V3 baseline,-0.011080500805263682,Worsened Week-4 evaluation
+V3: histogram boosting,Nonlinear boosting vs V3 baseline,0.009777754588208731,Improved Week-4 evaluation
+V4: Rich logistic,Fixed rich inputs; algorithm vs core logistic,-0.0110805008052631,95% season-bootstrap interval -0.072 to +0.050; includes zero.
+V4: Elastic-net logistic,Fixed rich inputs; algorithm vs core logistic,-0.0072188469258072,95% season-bootstrap interval -0.068 to +0.054; includes zero.
+V4: Random forest,Fixed rich inputs; algorithm vs core logistic,0.0116834598983781,95% season-bootstrap interval -0.038 to +0.062; includes zero.
+V4: Extra trees,Fixed rich inputs; algorithm vs core logistic,0.0285850009275822,95% season-bootstrap interval -0.017 to +0.074; includes zero.
+V4: Gradient boosting,Fixed rich inputs; algorithm vs core logistic,0.010278348088916,95% season-bootstrap interval -0.043 to +0.060; includes zero.
+V4: Histogram boosting,Fixed rich inputs; algorithm vs core logistic,0.009777754588209,95% season-bootstrap interval -0.061 to +0.077; includes zero.
+V4: rankings and text-first presentation,Descriptive/reporting change only,,"No forecast change; exposes special-teams ordering, uncertainty and the full audit trail."

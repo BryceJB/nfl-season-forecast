@@ -1,0 +1,200 @@
+{
+  "retrieved_date": "2026-10-07",
+  "maximum_historical_week": 10,
+  "current_week": 4,
+  "definitions": "neutral plays/drives: pre-play/start WP .05\u2013.95; exclude kneels/spikes/no-plays from offensive efficiency; drive scoring includes conversions attached to the drive; sustained: >=2 first downs",
+  "files": [
+    {
+      "season": 2003,
+      "source_url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2003.csv.gz",
+      "game_summary_sha256": "bfa808a6376b69da0e342a1b41e04dbc946184f8e674162b9e14a6ba660ac760",
+      "drive_summary_sha256": "92aa0d88916fb599afbad6ef79c53a049ed85799324585c1bde58f3f79ce864e",
+      "game_rows": 288,
+      "offensive_drives": 3328
+    },
+    {
+      "season": 2004,
+      "source_url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2004.csv.gz",
+      "game_summary_sha256": "c55a0016764e642221377c1998b99d667f395c22cd4b2de1792ba1fc475710a7",
+      "drive_summary_sha256": "3334483bf4fe327fd0e9acfb25bf05612d4f868a98b559c26084e57158e92d80",
+      "game_rows": 288,
+      "offensive_drives": 3260
+    },
+    {
+      "season": 2005,
+      "source_url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2005.csv.gz",
+      "game_summary_sha256": "6f45ea1b7f3dfaa172effd72cb627b333c9c3a5459145455e3e874d2d1372ca1",
+      "drive_summary_sha256": "147c345950a24d8f1134977adf3505a9a8470bf6230eb4089c091888684dfd97",
+      "game_rows": 288,
+      "offensive_drives": 3282
+    },
+    {
+      "season": 2006,
+      "source_url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2006.csv.gz",
+      "game_summary_sha256": "7d4d7fd88b3e2403ed87007cf4d8ca38f63b12af1fe9a2967cde838f8413a2dd",
+      "drive_summary_sha256": "0d6311a60c36dfccb5798d8ff7321f54f40af044f5f594b1a1d9a4d7584a2ca3",
+      "game_rows": 288,
+      "offensive_drives": 3282
+    },
+    {
+      "season": 2007,
+      "source_url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2007.csv.gz",
+      "game_summary_sha256": "f525bff0af8ed89440928f5cda5fa453dfc1e7cd556957f99ebd57afeed9fcae",
+      "drive_summary_sha256": "b170bc7be6e52a790c6b1d311129b33db57c52a36333e6ea843bedb867db9c2f",
+      "game_rows": 288,
+      "offensive_drives": 3177
+    },
+    {
+      "season": 2008,
+      "source_url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2008.csv.gz",
+      "game_summary_sha256": "053723f6d6ba845a892e6cc180f4b6133d0970e4af1cb2cb5f7cea76ddc363d0",
+      "drive_summary_sha256": "8c1a83a7a34ae80556fcfa357ab041534f169dc23047eddf78d57973faf6fbc8",
+      "game_rows": 288,
+      "offensive_drives": 3188
+    },
+    {
+      "season": 2009,
+      "source_url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2009.csv.gz",
+      "game_summary_sha256": "0549e373b05489f3f53d9a2fee1d525cf600189d68fe2a1ccfb5e43eab939d1e",
+      "drive_summary_sha256": "08712221bf6d2a213d2bba8b05a5b6a3dbcf6783895aca3997b4557a80d3d02f",
+      "game_rows": 288,
+      "offensive_drives": 3281
+    },
+    {
+      "season": 2010,
+      "source_url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2010.csv.gz",
+      "game_summary_sha256": "4efff02583f6fd6e9e75cd561d9a8d61d9bcd75952eab2545429fffa26d8d0ea",
+      "drive_summary_sha256": "db855f65609b96588e06c8d36d60c37075d7223c8053b2b63ff9df49996bfa1b",
+      "game_rows": 288,
+      "offensive_drives": 3293
+    },
+    {
+      "season": 2011,
+      "source_url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2011.csv.gz",
+      "game_summary_sha256": "35b41545eabe8d3e34af1ba2ef4e29f4280b75479239fb305d62dc3f42cf5a53",
+      "drive_summary_sha256": "6e0833fab0d1cd154f0bfb684d4246ee41ba8b525843940b6da64f094f2daaee",
+      "game_rows": 292,
+      "offensive_drives": 3334
+    },
+    {
+      "season": 2012,
+      "source_url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2012.csv.gz",
+      "game_summary_sha256": "7fa4461f3a1d56f0795c9891a8b64e13bf3049b6cc702e683af63cdca8ea605e",
+      "drive_summary_sha256": "61bcf0c07351e54ba894e85c237bf3fb1fc60cfc2e332d4470144481bb1adfbf",
+      "game_rows": 292,
+      "offensive_drives": 3271
+    },
+    {
+      "season": 2013,
+      "source_url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2013.csv.gz",
+      "game_summary_sha256": "7294a82333f909c81ba37906294bfd8b3837a1a6cbb533841b2721c2d3c37daa",
+      "drive_summary_sha256": "87210f55be2d74c30b2121b287823f004ae66bc655571032542bca9ee4597d85",
+      "game_rows": 294,
+      "offensive_drives": 3423
+    },
+    {
+      "season": 2014,
+      "source_url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2014.csv.gz",
+      "game_summary_sha256": "af074d42c6cff5422d1c4dd1cd7520e9add5a89b288ff6ad00f677640943aa81",
+      "drive_summary_sha256": "ff6217b7dbd0ca8631c80da0d02b27942ba270a72d5c64e5714230186e570856",
+      "game_rows": 294,
+      "offensive_drives": 3312
+    },
+    {
+      "season": 2015,
+      "source_url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2015.csv.gz",
+      "game_summary_sha256": "04e4168a49cc97dfbe2541c58b22af7d2d9b738cbd8d5c28061c49cc09699fd3",
+      "drive_summary_sha256": "7b864170e1415e69d297b26bba3bfec8c9e0f44eec55637afa2b255f01c92ab3",
+      "game_rows": 292,
+      "offensive_drives": 3295
+    },
+    {
+      "season": 2016,
+      "source_url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2016.csv.gz",
+      "game_summary_sha256": "834a5cd228f0b15f7e39d85c6f044adefc22d33fc3cb0c745f1f0688b49e0f1d",
+      "drive_summary_sha256": "55b30412841a4bbf5fcdb3a5c8b78738ed38561ad66c303d185b16281825f6d3",
+      "game_rows": 294,
+      "offensive_drives": 3249
+    },
+    {
+      "season": 2017,
+      "source_url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2017.csv.gz",
+      "game_summary_sha256": "138dce8f7f09f42c90162107d86b7245fb4fd1dc48b1ab439b04bb4782096695",
+      "drive_summary_sha256": "a63c9d4bfa773bc88b73cdc58b4138369f9b096954f3f3d3f5d89c7fc9f3cd42",
+      "game_rows": 292,
+      "offensive_drives": 3270
+    },
+    {
+      "season": 2018,
+      "source_url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2018.csv.gz",
+      "game_summary_sha256": "5fad99c35b4db9b91bb29ae5cd22274d3f15c7f4e011e7b14ac7f76d37def02b",
+      "drive_summary_sha256": "d038b7b28f462c7caa68a2ce598e9ba8e099786426ff4e40e9486b61526d1684",
+      "game_rows": 296,
+      "offensive_drives": 3246
+    },
+    {
+      "season": 2019,
+      "source_url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2019.csv.gz",
+      "game_summary_sha256": "49da84c5845c6ce3f0f8f621923f7781db6df27660af7917987f77284c513d1f",
+      "drive_summary_sha256": "cf5a428307f5764a6aaa2979df48d5253e26133d96741c68ba1be2c13d4920f4",
+      "game_rows": 296,
+      "offensive_drives": 3203
+    },
+    {
+      "season": 2020,
+      "source_url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2020.csv.gz",
+      "game_summary_sha256": "00609c0b120de7b94baeeecdbd949468ed510787d41b0a06efb29e16dbab1241",
+      "drive_summary_sha256": "c3bc8c094fa9400abe09dbf75d445496e05ea9d5072888db6501d88e401678a6",
+      "game_rows": 294,
+      "offensive_drives": 3072
+    },
+    {
+      "season": 2021,
+      "source_url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2021.csv.gz",
+      "game_summary_sha256": "39244a3886c607e17e58eaaeed62c9cbfa03901cc8719167137e959a9ee844b6",
+      "drive_summary_sha256": "f7ffeab61b03258947b71f158efc4a662071ff5689d18e2d27f9962620a34ef2",
+      "game_rows": 300,
+      "offensive_drives": 3158
+    },
+    {
+      "season": 2022,
+      "source_url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2022.csv.gz",
+      "game_summary_sha256": "9129f464b6fa236cb7e6702e7312d0130600c110c3ccee5f924719bcc2176c00",
+      "drive_summary_sha256": "c5ab65a571d68b792a11061fc269faf364ad96cf482477bd7b80f08245badbdd",
+      "game_rows": 300,
+      "offensive_drives": 3144
+    },
+    {
+      "season": 2023,
+      "source_url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2023.csv.gz",
+      "game_summary_sha256": "5d11fa5069d40a9b04c08757cad9e0219ffe81bcac83a5cd7699998756f5712f",
+      "drive_summary_sha256": "c97b70527254cbbe9dea5813acfd53471d1f0ff60976fa5e9b6dee93b7e365a8",
+      "game_rows": 300,
+      "offensive_drives": 3214
+    },
+    {
+      "season": 2024,
+      "source_url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2024.csv.gz",
+      "game_summary_sha256": "166c8b56ae04dc900e7e63862a0eb91bd182743684b5e933e234fb91cfd44e10",
+      "drive_summary_sha256": "cbc7b6267ea1477931b42c5a923c4b137bde849028d7c9cd7014d75e7f73305e",
+      "game_rows": 304,
+      "offensive_drives": 3183
+    },
+    {
+      "season": 2025,
+      "source_url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2025.csv.gz",
+      "game_summary_sha256": "87f6372bc309f46c8022d71e39c09f505f2469b191e3c112c5b543a4b7160e68",
+      "drive_summary_sha256": "9d4393129d926838288723dd02a4e7c06cfdd0210997d291a710c6487d703a78",
+      "game_rows": 298,
+      "offensive_drives": 3036
+    },
+    {
+      "season": 2026,
+      "source_url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2026.csv.gz",
+      "game_summary_sha256": "dbc80ca801d9be6b041e5823646c6c92b80a21e1cb9fb9566f19be8675118d81",
+      "drive_summary_sha256": "95471157df408c6f366939b9e01202b09bef9dd1d90581b30747bdf038389a6d",
+      "game_rows": 128,
+      "offensive_drives": 1337
+    }
+  ]
+}

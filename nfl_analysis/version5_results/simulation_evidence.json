@@ -1,0 +1,20 @@
+{
+  "version": 5,
+  "selected_model": "Core logistic",
+  "feature_names": [
+    "win_rate",
+    "strength",
+    "home_venue"
+  ],
+  "season_simulations": 256000,
+  "probability_bootstraps": 64,
+  "draws_per_bootstrap": 4000,
+  "remaining_games": 208,
+  "completed_games": 64,
+  "future_ties_simulated": false,
+  "conditional_game_independence": "Game outcomes are conditionally independent within a probability fit; sharing the sampled fit induces parameter correlation.",
+  "maximum_record_row_sum_error": 0.0,
+  "maximum_monte_carlo_se_percentage_points": 0.09882117688026186,
+  "maximum_point_expected_win_change": 1.7763568394002505e-15,
+  "seed": 20261007
+}

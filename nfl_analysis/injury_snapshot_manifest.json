@@ -1,0 +1,7 @@
+{
+  "source_url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
+  "retrieved_date": "2026-10-07",
+  "publication_timestamps_available": false,
+  "sha256": "e5b9e6f6b790481d5d50a36ce935f47c7dcc3223492556150ec66bc835fdca51",
+  "use": "Current practice snapshot only; no absence probabilities and no historical training features"
+}
